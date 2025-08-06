@@ -1,0 +1,306 @@
+
+.nutrition-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* center horizontally */
+  width: 100%;
+}
+
+.nutrition-scanner {
+  display: grid;
+  grid-template-columns: 1fr 1fr 400px;
+  gap: 24px;
+  padding: 24px;
+  background-color: #f8fafc;
+  max-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  margin-left: 20px; /* Space for sidebar */
+  overflow-y: auto;
+  margin-top: 10px;
+}
+.title{
+  font-size: 24px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 20px;
+  text-align: center;
+  /* margin-left: 100px; */
+}
+
+        .section {
+          background: white;
+          border-radius: 16px;
+          padding: 24px;
+          box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+          height: fit-content;
+        }
+
+        .section-title {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          font-size: 18px;
+          font-weight: 600;
+          color: #1e293b;
+          margin-bottom: 20px;
+        }
+
+        .camera-section {
+          display: flex;
+          flex-direction: column;
+          gap: 16px;
+        }
+
+        .camera-button {
+          background: #10b981;
+          color: white;
+          border: none;
+          border-radius: 12px;
+          padding: 20px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 12px;
+          font-size: 16px;
+          font-weight: 500;
+          cursor: pointer;
+          transition: background-color 0.2s;
+        }
+
+        .camera-button:hover {
+          background: #059669;
+        }
+
+        .upload-button {
+          background: transparent;
+          color: #64748b;
+          border: 2px dashed #cbd5e1;
+          border-radius: 12px;
+          padding: 16px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 8px;
+          cursor: pointer;
+          transition: all 0.2s;
+        }
+
+        .upload-button:hover {
+          border-color: #10b981;
+          color: #10b981;
+        }
+
+        .add-food-section {
+          display: flex;
+          flex-direction: column;
+          gap: 16px;
+        }
+
+        .input-field {
+          padding: 12px 16px;
+          border: 2px solid #e2e8f0;
+          border-radius: 8px;
+          font-size: 14px;
+          transition: border-color 0.2s;
+        }
+
+        .input-field:focus {
+          outline: none;
+          border-color: #10b981;
+        }
+
+        .input-field::placeholder {
+          color: #94a3b8;
+        }
+
+        .add-button {
+          background: #10b981;
+          color: white;
+          border: none;
+          border-radius: 8px;
+          padding: 12px 20px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 8px;
+          cursor: pointer;
+          font-weight: 500;
+          transition: background-color 0.2s;
+        }
+
+        .add-button:hover {
+          background: #059669;
+        }
+
+        .food-log {
+          display: flex;
+          flex-direction: column;
+          gap: 12px;
+        }
+
+        .food-item {
+          display: flex;
+          align-items: center;
+          gap: 12px;
+          padding: 12px;
+          background: #f8fafc;
+          border-radius: 8px;
+          border-left: 4px solid #10b981;
+        }
+
+        .food-icon {
+          font-size: 24px;
+          width: 40px;
+          height: 40px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          background: #ecfdf5;
+          border-radius: 50%;
+        }
+
+        .food-info {
+          flex: 1;
+        }
+
+        .food-name {
+          font-weight: 500;
+          color: #1e293b;
+          margin-bottom: 2px;
+        }
+
+        .food-time {
+          font-size: 12px;
+          color: #64748b;
+        }
+
+        .food-calories {
+          font-weight: 600;
+          color: #10b981;
+          font-size: 14px;
+        }
+
+        .nutrition-insights {
+          display: flex;
+          flex-direction: column;
+          gap: 20px;
+        }
+
+        .progress-card {
+          background: linear-gradient(135deg, #10b981, #059669);
+          color: white;
+          border-radius: 12px;
+          padding: 20px;
+          text-align: center;
+        }
+
+        .calories-consumed {
+          font-size: 32px;
+          font-weight: 700;
+          margin-bottom: 8px;
+        }
+
+        .calories-goal {
+          opacity: 0.9;
+          font-size: 14px;
+        }
+
+        .progress-bar {
+          width: 100%;
+          height: 8px;
+          background: rgba(255,255,255,0.3);
+          border-radius: 4px;
+          margin: 16px 0;
+          overflow: hidden;
+        }
+
+        .progress-fill {
+          height: 100%;
+          background: white;
+          border-radius: 4px;
+          transition: width 0.3s ease;
+        }
+
+        .macros-grid {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 12px;
+        }
+
+        .macro-card {
+          background: #f8fafc;
+          padding: 16px;
+          border-radius: 8px;
+          text-align: center;
+        }
+
+        .macro-value {
+          font-size: 18px;
+          font-weight: 600;
+          color: #1e293b;
+          margin-bottom: 4px;
+        }
+
+        .macro-label {
+          font-size: 12px;
+          color: #64748b;
+          text-transform: uppercase;
+          letter-spacing: 0.5px;
+        }
+
+        .suggestions {
+          background: #f1f5f9;
+          border-radius: 8px;
+          padding: 16px;
+        }
+
+        .suggestion-item {
+          padding: 8px 0;
+          border-bottom: 1px solid #e2e8f0;
+          font-size: 14px;
+          color: #475569;
+        }
+
+        .suggestion-item:last-child {
+          border-bottom: none;
+        }
+
+        .suggestion-title {
+          font-weight: 500;
+          color: #334155;
+        }
+
+        .ai-assistant {
+          background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+          color: white;
+          border-radius: 12px;
+          padding: 16px;
+          text-align: center;
+          cursor: pointer;
+          transition: transform 0.2s;
+        }
+
+        .ai-assistant:hover {
+          transform: translateY(-2px);
+        }
+
+        .ai-title {
+          font-weight: 600;
+          margin-bottom: 8px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 8px;
+        }
+
+        .ai-description {
+          font-size: 12px;
+          opacity: 0.9;
+        }
+
+        @media (max-width: 1200px) {
+          .nutrition-scanner {
+            grid-template-columns: 1fr;
+            margin-left: 0;
+          }
+        }

@@ -1,0 +1,42 @@
+/* Ensure full height */
+.sidebar-container {
+  height: 100vh;
+  width: 250px;
+  background: #6c3aa2; /* light purple */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Sidebar base style */
+.custom-sidebar {
+  height: 100%;
+  background-color: #56426d !important; /* soft lavender */
+  color: #5a189a; /* deep purple for text */
+  border-right: 1px solid #d3c0f9;
+}
+
+/* Menu items */
+.pro-sidebar .pro-menu-item {
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 16px;
+  padding: 12px;
+  border-radius: 10px;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Hover and active states */
+.pro-sidebar .pro-menu-item:hover {
+  background-color: #d0bfff;
+  color: #3c096c;
+}
+
+.pro-sidebar .pro-menu-item.active {
+  background-color: #cdb4db;
+  color: #3c096c;
+}
+
+/* Icons and spacing */
+.pro-sidebar .pro-icon-wrapper {
+  background-color: transparent;
+  color: #7b2cbf;
+}

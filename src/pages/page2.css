@@ -1,0 +1,137 @@
+.page2-container {
+  display: flex;
+  min-height: 100vh; /* Make it full height */
+  width: 100vw; /* Make it full width */
+  background-color: #FDDDE7; /* Light pink theme */
+  font-family: Arial, sans-serif;
+}
+
+.left-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+}
+
+.logo-container {
+  background-color: #FFB6C1; /* Slightly darker pink for logo background */
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.logo-text {
+  font-size: 48px;
+  color: #FFF;
+  font-weight: bold;
+}
+
+.welcome-title {
+  font-size: 36px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.welcome-subtitle {
+  font-size: 18px;
+  color: #555;
+  max-width: 400px;
+}
+
+.right-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-color: #FFF;
+  border-top-left-radius: 50px;
+  border-bottom-left-radius: 50px;
+  box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.question-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.selection-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 80%;
+  max-width: 300px;
+  margin-bottom: 30px;
+}
+
+.selection-button {
+  background-color: #FFFFFF;
+  padding: 15px;
+  border-radius: 10px;
+  border: 2px solid #FF637E; /* Pink border */
+  color: #333;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.selection-button:hover {
+  background-color: #FF637E;
+  color: #FFF;
+}
+
+.input-group {
+  width: 80%;
+  max-width: 300px;
+  margin-bottom: 20px;
+}
+
+.input-label {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.text-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #333;
+}
+
+.text-input:focus {
+  outline: none;
+  border-color: #FF637E;
+  box-shadow: 0 0 0 3px rgba(255, 99, 126, 0.2);
+}
+
+.continue-button {
+  background-color: #FF637E;
+  color: #FFF;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.continue-button:hover {
+  background-color: #E04B6A;
+}
